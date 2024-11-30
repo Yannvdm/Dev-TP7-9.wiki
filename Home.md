@@ -8,3 +8,6 @@ https://github.com/Yannvdm/Dev-TP7-9/blob/main/Fract.py
 
 ### test.py 
 https://github.com/Yannvdm/Dev-TP7-9/blob/main/test.py
+
+### Vidéo présentation
+https://youtu.be/SJp1oAUFTEc
