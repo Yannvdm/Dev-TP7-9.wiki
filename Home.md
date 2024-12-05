@@ -1,7 +1,7 @@
 ## Yann Vandermeulen 2TM1 HE202360
 Les fichier trois fichiers python:
 ### main.py
-https://github.com/Yannvdm/Dev-TP7-9/blob/main/Fract.py
+https://github.com/Yannvdm/Dev-TP7-9/blob/main/main.py
 
 ### Fract.py 
 https://github.com/Yannvdm/Dev-TP7-9/blob/main/Fract.py
