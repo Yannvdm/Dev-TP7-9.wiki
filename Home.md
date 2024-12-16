@@ -15,3 +15,8 @@ https://youtu.be/SJp1oAUFTEc
 ### Excel
 ![image](https://github.com/user-attachments/assets/a295b198-381f-40d4-a5d5-8f41950610d5)
 
+### PEP8 a été activé
+![image](https://github.com/user-attachments/assets/6c03d934-fb08-468f-8057-f4920be497b2)
+
+
+
